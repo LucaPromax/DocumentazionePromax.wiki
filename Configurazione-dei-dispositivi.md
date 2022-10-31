@@ -1,0 +1,1 @@
+In questo documento vengono descritte le operazioni necessarie per la configurazione dei dispositivi controllabili dai sistemi Promax tramite gli IO sia analogici che digitali, e tramite i bus di campo
