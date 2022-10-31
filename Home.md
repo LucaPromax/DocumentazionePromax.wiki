@@ -4,7 +4,7 @@ Benvenuti nella documentazione per la gestione dei sistemi Promax. Nelle pagine 
   <b>Programmazione del sistema</b>
 </ul>
 <ul>
-  <b>Configurazione dei dispositivi</b>
+  <b><a href="./Configurazione-dei-dispositivi">Configurazione dei dispositivi</a></b>
 </ul>
 <ul>
   <b>Utilizzo delle librerie .NET Framework</b>
