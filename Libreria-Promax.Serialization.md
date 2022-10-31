@@ -7,6 +7,145 @@ L'utilizzo è molto semplice, di seguito vengono descritte le modalità per la s
 <ul><a href="#deserialization">Deserializzazione di un oggetto</a></ul>
 
 <H1><a id="description">Descrizione degli oggetti di libreria</a><a href="#home"><img src="./Images/return.png" width="12" height="12" alt="home"/></a></H1>
+Nella libreria sono presenti le classi e le interfacce atte alla gestione della serializzazione. Le classi da utilizzare sono:
+<ul><b>Promax.Serialization.PxSerializerFactory</b> - Classe per la creazione dell'oggetto di serializzazione voluto</ul>
+<ul><b>Promax.Serialization.PxSerializerLogger</b> - Classe con soli metodi statici per la gestione del log dei dati della libreria</ul>
+Per quanto riguarda le interfacce, quelle presenti e da utilizzare sono:
+<ul><b>Promax.Serialization.IPxSerializer&lt;T&gt;</b> - Interfaccia dell'oggetto di serializzazione</ul>
+<ul><b>Promax.Serialization.IPxSerializerLogger</b> - Interfaccia dalla quale derivare una classe personalizzata per la ricezione dei dati del log della libreria</ul> 
+
+<H2>Classe PxSerializerFactory</H2>
+Questa classe contiene solo il metodo 
+<pre>
+  ///
+  /// Creazione del gestore della serializzazione
+  ///
+  /// T - Tipo di dato da serializzare
+  /// name - Nome del gestore
+  //
+  /// Restituisce l'oggetto creato o null
+  public static IPxSerializer&lt;T&gt; CreateSerializer&lt;T&gt;(string name);
+</pre>
+che deve essere richiamato per la creazione dell'oggetto di serializzazione. I parametri sono:
+<ul><b>name</b> - Nome del tipo di serializzazione desiderata. I valori permessi al momento sono:
+<li><b>XML</b></li>
+<li><b>JSON</b></li>
+</ul>
+Per l'utilizzo vedere i paragrafi della serializzazione e deserializzazione
+
+<H2>Classe PxSerializerLogger</H2>
+Questa classe contiene i seguenti metodi: 
+<pre>
+  ///
+  /// Log dei dati per un errore fatale
+  ///
+  /// message - Messaggio del log
+  /// data - Dato del log, tipicamente l'eccezione
+  public static void LogFatalError(string message, object data);
+
+  ///
+  /// Log dei dati per un errore
+  ///
+  /// message - Messaggio del log
+  /// data - Dato del log, tipicamente l'eccezione
+  public static void LogError(string message, object data);
+
+  ///
+  /// Log dei dati per un warning
+  ///
+  /// message - Messaggio del log
+  /// data - Dato del log, tipicamente l'eccezione
+  public static void LogWarning(string message, object data);
+
+  ///
+  /// Log dei dati di informazione
+  ///
+  /// message - Messaggio del log
+  /// data - Dato del log, tipicamente l'eccezione
+  public static void LogInfo(string message, object data);
+</pre>
+che deve essere richiamato per la creazione dell'oggetto di serializzazione. I parametri sono:
+<ul><b>name</b> - Nome del tipo di serializzazione desiderata. I valori permessi al momento sono:
+<li><b>XML</b></li>
+<li><b>JSON</b></li>
+</ul>
+Per l'utilizzo vedere i paragrafi della serializzazione e deserializzazione<br>
+Le proprietà della classe sono:<br>
+<pre>
+  ///
+  /// Interfaccia per il logger della libreria
+  ///
+  public static IPxSerializerLogger Logger
+  {
+    set;
+    get;
+  }
+</pre>
+Questa interfaccia deve essere assegnata al gestore del log per poter ricevere i dati dei logs della libreria. I metodi dell'interfaccia sono i seguenti:<br>
+<pre>
+  ///
+  /// Log di un errore fatale
+  ///
+  /// message - Messaggio del log
+  /// data - Dato del log, tipicamente l'eccezione
+  void LogFatalError(string message, object data);
+
+  ///
+  /// Log di un errore
+  ///
+  /// message - Messaggio del log
+  /// data - Dato del log, tipicamente l'eccezione
+  void LogError(string message, object data);
+
+  ///
+  /// Log di un warning
+  ///
+  /// message - Messaggio del log
+  /// data - Dato del log, tipicamente l'eccezione
+  void LogWarning(string message, object data);
+
+  ///
+  /// Log per informazione
+  ///
+  /// message - Messaggio del log
+  /// data - Dato del log, tipicamente l'eccezione
+  void LogInfo(string message, object data);
+</pre>
+L'interfaccia deve essere implementata da una classe personalizzata e per poterla utilizzare questo e il codice di esempio:
+<pre>
+  public class LoggerData : IPxSerializerLogger
+  {
+    public void LogFatalError(string message, object data)
+    {
+      Console.WriteLine(message);
+    }
+
+    void LogError(string message, object data)
+    {
+      Console.WriteLine(message);
+    }
+
+    void LogWarning(string message, object data)
+    {
+      Console.WriteLine(message);
+    }
+
+    void LogInfo(string message, object data)
+    {
+      Console.WriteLine(message);
+    }
+  }
+
+  public class Program
+  {
+    public static Main()
+    {
+      LoggerData ld = new LoggerData();
+      PxSerializerLogger.Logger = ld;
+      ...
+    }
+  }
+</pre>
 
 <H1><a id="serialization">Serializzazione di un oggetto</a><a href="#home"><img src="./Images/return.png" width="12" height="12" alt="home"/></a></H1>
 I passi da seguire per la serializzazione di un oggetto sono i seguenti:<br>
