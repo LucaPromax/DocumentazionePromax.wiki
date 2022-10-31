@@ -5,7 +5,7 @@
 
 <H1><a id="description">Descrizione degli oggetti di libreria</a><a href="#home"><img src="./Images/return.png" width="12" height="12" alt="home"/></a></H1>
 
-<H1><a id="serialization">Serializzazione di un oggetto</a><a href="#home"><img src="https://github.com/LucaPromax/DocumentazionePromax/blob/main/Images/return.png" width="12" height="12" alt="home"/></a></H1>
+<H1><a id="serialization">Serializzazione di un oggetto</a><a href="#home"><img src="./Images/return.png" width="12" height="12" alt="home"/></a></H1>
 I passi da seguire per la serializzazione di un oggetto sono i seguenti:<br>
 
 <H2>1 - Creazione dell'oggetto</H2><br>
@@ -56,7 +56,7 @@ ser.SerializeToFile(c1, filename);
 </pre>
 Anche in questo caso <b>Container</b> è il tipo dell'oggetto da serializzare<br>
 
-<H1><a id="deserialization">Deserializzazione di un oggetto</a><a href="#home"><img src="https://github.com/LucaPromax/DocumentazionePromax/blob/main/Images/return.png" width="12" height="12" alt="home"/></a></H1>
+<H1><a id="deserialization">Deserializzazione di un oggetto</a><a href="#home"><img src="./Images/return.png" width="12" height="12" alt="home"/></a></H1>
 I passi da seguire per la deserializzazione di un oggetto sono i seguenti:<br>
 
 <H2>1 - Creazione dell'oggetto</H2><br>
