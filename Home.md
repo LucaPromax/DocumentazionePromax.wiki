@@ -6,7 +6,5 @@ Benvenuti nella documentazione per la gestione dei sistemi Promax. Nelle pagine 
   <b><a href="./Configurazione-dei-dispositivi">Configurazione dei dispositivi</a></b>
 </ul>
 <ul>
-  <b>Utilizzo delle librerie .NET Framework</b>
-   <ul><a href="./Libreria-Promax.DB">Promax.DB</a></ul>
-   <ul><a href="./Libreria-Promax.Serialization">Promax.Serialization</a></ul>
+  <b><a href="./Librerie-.NET-Promax">Librerie .NET Framework</a></b>
 </ul>
