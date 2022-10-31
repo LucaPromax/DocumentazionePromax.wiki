@@ -1,4 +1,6 @@
-<a id="home"></a>Questa libreria permette la serializzazione dei dati in formato <b>XML</b> oppure <b>JSON</b>. L'utilizzo è molto semplice, di seguito vengono descritte le modalità per la serializzazione e la deserializzazione. Per l'utilizzo della libreria:<br>
+<a id="home"></a>Questa libreria permette la serializzazione dei dati in formato <b>XML</b> oppure <b>JSON</b>. <br>
+A questo <a href="./Bin/Promax.Serialization/Promax.Serialization.dll">link</a> potete scaricare la dll della libreria
+L'utilizzo è molto semplice, di seguito vengono descritte le modalità per la serializzazione e la deserializzazione. Per l'utilizzo della libreria:<br>
 <ul><a href="#description">Descrizione degli oggetti della libreria</a></ul>
 <ul><a href="#serialization">Serializzazione di un oggetto</a></ul>
 <ul><a href="#deserialization">Deserializzazione di un oggetto</a></ul>
