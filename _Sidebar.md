@@ -1,13 +1,12 @@
 <ul><b>Home</b>
 <ul>
-  <b>Programmazione del sistema</b>
+  <b><a href="./Programmazione-del-sistema">Programmazione del sistema</a></b>
 </ul>
 <ul>
-  <b>Configurazione dei dispositivi</b>
+  <b><a href="./Configurazione-dei-dispositivi">Configurazione dei dispositivi</a></b>
 </ul>
 <ul>
   <b>Utilizzo delle librerie .NET Framework</b>
-   <ul><a href="https://github.com/LucaPromax/DocumentazionePromax/wiki/Libreria-Promax.DB">Promax.DB</a></ul>
-   <ul><a href="https://github.com/LucaPromax/DocumentazionePromax/wiki/Libreria-Promax.Serialization">Promax.Serialization</a></ul>
-</ul>
+   <ul><a href="./Libreria-Promax.DB">Promax.DB</a></ul>
+   <ul><a href="./Libreria-Promax.Serialization">Promax.Serialization</a></ul>
 </ul>
