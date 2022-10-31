@@ -3,7 +3,7 @@ Questa libreria permette la serializzazione dei dati in formato <b>XML</b> oppur
 I passi da seguire per la serializzazione di un oggetto sono i seguenti:<br>
 
 <H2>1 - Creazione dell'oggetto</H2><br>
-L'oggetto che dovrà essere serializzato dovrà esssere scritto come un qualunque oggetto .NET con le proprietà pubbliche sia per <b>set</b> che per <b>get</b>. Se si sceglierà di serializzarlo in formato <b>JSON</b>, le proprietà dovreanno avere l'attributp <b>JsonMember</b>. Un esempio di oggetto può essere questo:<br>
+L'oggetto che dovrà essere serializzato dovrà essere scritto come un qualunque oggetto .NET con le proprietà pubbliche sia per <b>set</b> che per <b>get</b>. Se si sceglierà di serializzarlo in formato <b>JSON</b>, le proprietà dovranno avere l'attributo <b>JsonMember</b>. Un esempio di oggetto può essere questo:<br>
 <pre>
 public class Container
 {
