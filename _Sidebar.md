@@ -8,6 +8,6 @@
 <ul>
   <b>Utilizzo delle librerie .NET Framework</b>
    <ul><a href="https://github.com/LucaPromax/DocumentazionePromax/wiki/Libreria-Promax.DB">Promax.DB</a></ul>
-   <li><a href="https://github.com/LucaPromax/DocumentazionePromax/wiki/Libreria-Promax.Serialization">Promax.Serialization</a></li>
+   <ul><a href="https://github.com/LucaPromax/DocumentazionePromax/wiki/Libreria-Promax.Serialization">Promax.Serialization</a></ul>
 </ul>
 </ul>
