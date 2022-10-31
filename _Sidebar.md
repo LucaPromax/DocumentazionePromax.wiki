@@ -1,9 +1,9 @@
 <ul><b>Home</b>
 <ul>
-  <b>Programmazione dei sistemi Promax</b>
+  <b>Programmazione del sistema</b>
 </ul>
 <ul>
-  <b>Configurazione dei drives collegabili ai sistemi Promax</b>
+  <b>Configurazione dei dispositivi</b>
 </ul>
 <ul>
   <b>Utilizzo delle librerie .NET Framework</b>
