@@ -1,1 +1,1 @@
-Libreria per serializzazione dei dati
+Questa libreria permette la serializzazione dei dati in formato **Xml** oppure **Json**
