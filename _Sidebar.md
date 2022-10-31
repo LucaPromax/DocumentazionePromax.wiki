@@ -5,8 +5,9 @@
 <ul>
   <b>Configurazione dei drives collegabili ai sistemi Promax</b>
 </ul>
-<ul><b>Utilizzo delle librerie .NET Framework</b>
-   <li><a href="https://github.com/LucaPromax/DocumentazionePromax/wiki/Libreria-Promax.DB">Promax.DB</a></li>
+<ul>
+  <b>Utilizzo delle librerie .NET Framework</b>
+   <ul><a href="https://github.com/LucaPromax/DocumentazionePromax/wiki/Libreria-Promax.DB">Promax.DB</a></ul>
    <li><a href="https://github.com/LucaPromax/DocumentazionePromax/wiki/Libreria-Promax.Serialization">Promax.Serialization</a></li>
 </ul>
 </ul>
