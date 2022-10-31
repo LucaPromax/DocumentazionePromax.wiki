@@ -3,7 +3,7 @@
 <ul><a href="#serialization">Serializzazione di un oggetto</a></ul>
 <ul><a href="#deserialization">Deserializzazione di un oggetto</a></ul>
 
-<H1><a id="description">Descrizione degli oggetti di libreria</a><a href="#home"><img src="https://github.com/LucaPromax/DocumentazionePromax/blob/main/Images/return.png" width="12" height="12" alt="home"/></a></H1>
+<H1><a id="description">Descrizione degli oggetti di libreria</a><a href="#home"><img src="./Images/return.png" width="12" height="12" alt="home"/></a></H1>
 
 <H1><a id="serialization">Serializzazione di un oggetto</a><a href="#home"><img src="https://github.com/LucaPromax/DocumentazionePromax/blob/main/Images/return.png" width="12" height="12" alt="home"/></a></H1>
 I passi da seguire per la serializzazione di un oggetto sono i seguenti:<br>
