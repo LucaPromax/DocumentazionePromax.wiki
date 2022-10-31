@@ -1,7 +1,75 @@
-Questa libreria permette la serializzazione dei dati in formato **Xml** oppure **Json**. L'utilizzo è molto semplice, ed i passi da seguire sono i seguenti:
-* Creazione del gestore di serializzazione
-Per la creazione del gestore di serializzazione, si deve utilizzare la classe **PxSerializerFactory** in questo modo:
-`
-// Crea il gestore della serializzazione
-IPxSerializer<Container> ser = PxSerializerFactory.CreateSerializer<Container>("XML");
-`
+Questa libreria permette la serializzazione dei dati in formato <b>XML</b> oppure <b>JSON</b>. L'utilizzo è molto semplice, di seguito vengono descritte le modalità per la serializzazione e la deserializzazione
+<H1>Serializzazione di un oggetto</H1>
+I passi da seguire per la serializzazione di un oggetto sono i seguenti:<br>
+
+<H2>1 - Creazione dell'oggetto</H2><br>
+L'oggetto che dovrà essere serializzato dovrà esssere scritto come un qualunque oggetto .NET con le proprietà pubbliche sia per <b>set</b> che per <b>get</b>. Se si sceglierà di serializzarlo in formato <b>JSON</b>, le proprietà dovreanno avere l'attributp <b>JsonMember</b>. Un esempio di oggetto può essere questo:<br>
+<pre>
+public class Container
+{
+  [JsonMember("Person")]
+  public Person Person;
+  [JsonMember("PersonList")]
+  public List<Person> PersonList;
+  [JsonMember("IntegerList")]
+  public List<int> IntegerList;
+  [JsonMember("IntegerArray")]
+  public int[] IntegerArray;
+  [JsonMember("StringValue")]
+  public string StringValue;
+  [JsonMember("BoolValue")]
+  public bool BoolValue;
+  [JsonMember("IntegerValue")]
+  public Int32 IntegerValue;
+  [JsonMember("DoubleValue")]
+  public double DoubleValue;
+  [XmlIgnore]
+  public string NotSerializedString;
+}
+</pre>
+L'oggetto può contenere anche altri oggetti al suo interno o liste di oggetti ed array oltre ai tipi base del linguaggio. Per gli attributi delle proprietà, possono anche essere utilizzati gli attributi standard per il formato <b>XML</b>.<br>Se non si volesse serializzare una proprietà nel formato <b>JSON</b>, non si dovrà mettere l'attributo <b>JsonMember</b>.Gli attributi definiti nella libreria per la serializzazione <b>JSON</b> sono:
+<ul><b>JsonMember</b> - Utilizzato per dare un nome per il salvataggio del dato</ul>
+
+<H2>2 - Serializzazione in formato testo</H2><br>
+Per la serializzazione di un oggetto in formato testo, si deve utilizzare il seguente codice:<br>
+<pre>
+// Creazione della classe di serializzazione
+IPxSerializer&lt;Container&gt; ser = PxSerializerFactory.CreateSerializer&lt;Container&gt;("XML");
+// Serializzazione dell'oggetto
+string txt = ser.SerializeToText(c1);
+</pre>
+Dove <b>Container</b> è il tipo dell'oggetto da serializzare<br>
+
+<H2>3 - Serializzazione in file</H2><br>
+Per la serializzazione di un oggetto in un file, si deve utilizzare il seguente codice:<br>
+<pre>
+// Creazione della classe di serializzazione
+IPxSerializer&lt;Container&gt; ser = PxSerializerFactory.CreateSerializer&lt;Container&gt;("XML");
+// Serializzazione dell'oggetto
+ser.SerializeToFile(c1, filename);
+</pre>
+Anche in questo caso <b>Container</b> è il tipo dell'oggetto da serializzare<br>
+
+<H1>Deserializzazione di un oggetto</H1>
+I passi da seguire per la deserializzazione di un oggetto sono i seguenti:<br>
+
+<H2>1 - Creazione dell'oggetto</H2><br>
+La creazione dell'oggetto è la medesima della serializzazione
+
+<H2>2 - Deserializzazione da formato testo</H2><br>
+Per la deserializzazione di un oggetto dal formato testo, si deve utilizzare il seguente codice:<br>
+<pre>
+// Creazione della classe di deserializzazione
+IPxSerializer&lt;Container&gt; ser = PxSerializerFactory.CreateSerializer&lt;Container&gt;("XML");
+// Deserializzazione dell'oggetto
+Container c1 = ser.DeserializeFromText(txt);
+</pre>
+
+<H2>3 - Deserializzazione in file</H2><br>
+Per la deserializzazione di un oggetto da un file, si deve utilizzare il seguente codice:<br>
+<pre>
+// Creazione della classe di deserializzazione
+IPxSerializer&lt;Container&gt; ser = PxSerializerFactory.CreateSerializer&lt;Container&gt;("XML");
+// Serializzazione dell'oggetto
+Container c1 = ser.DeserializeFromFile(filename);
+</pre>
