@@ -1,5 +1,11 @@
-Questa libreria permette la serializzazione dei dati in formato <b>XML</b> oppure <b>JSON</b>. L'utilizzo è molto semplice, di seguito vengono descritte le modalità per la serializzazione e la deserializzazione
-<H1>Serializzazione di un oggetto</H1>
+<a id="home"></a>Questa libreria permette la serializzazione dei dati in formato <b>XML</b> oppure <b>JSON</b>. L'utilizzo è molto semplice, di seguito vengono descritte le modalità per la serializzazione e la deserializzazione. Per l'utilizzo della libreria:<br>
+<ul><a href="#description">Descrizione degli oggetti della libreria</a></ul>
+<ul><a href="#serialization">Serializzazione di un oggetto</a></ul>
+<ul><a href="#deserialization">Deserializzazione di un oggetto</a></ul>
+
+<H1><a id="description">Descrizione degli oggetti di libreria</a><a href="#home"></a></H1>
+
+<H1><a id="serialization">Serializzazione di un oggetto</a><a href="#home"></a></H1>
 I passi da seguire per la serializzazione di un oggetto sono i seguenti:<br>
 
 <H2>1 - Creazione dell'oggetto</H2><br>
@@ -50,7 +56,7 @@ ser.SerializeToFile(c1, filename);
 </pre>
 Anche in questo caso <b>Container</b> è il tipo dell'oggetto da serializzare<br>
 
-<H1>Deserializzazione di un oggetto</H1>
+<H1><a id="deserialization">Deserializzazione di un oggetto</a><a href="#home"></a></H1>
 I passi da seguire per la deserializzazione di un oggetto sono i seguenti:<br>
 
 <H2>1 - Creazione dell'oggetto</H2><br>
