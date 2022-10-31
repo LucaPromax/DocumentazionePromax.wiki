@@ -1,5 +1,6 @@
 <a id="home"></a>Questa libreria permette la serializzazione dei dati in formato <b>XML</b> oppure <b>JSON</b>. <br>
-A questo <a href="./Bin/Promax.Serialization/Promax.Serialization.dll">link</a> potete scaricare la dll della libreria
+Dalla lista seguente potete scaricare la dll della libreria per le seguenti versioni di framework:
+<ul><a href="./Bin/Promax.Serialization/Promax.Serialization.dll">.NET Framework 4.5 o superiore</a></ul>
 L'utilizzo è molto semplice, di seguito vengono descritte le modalità per la serializzazione e la deserializzazione. Per l'utilizzo della libreria:<br>
 <ul><a href="#description">Descrizione degli oggetti della libreria</a></ul>
 <ul><a href="#serialization">Serializzazione di un oggetto</a></ul>
